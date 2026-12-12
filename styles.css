@@ -208,6 +208,13 @@ nav.top .wrap {
   text-decoration: none;
 }
 
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  display: block;
+  flex-shrink: 0;
+}
+
 .links {
   display: flex;
   flex-wrap: wrap;
